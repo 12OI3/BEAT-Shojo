@@ -1,0 +1,80 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4954302e4702cf8468d559b9bd9d3d38, type: 3}
+  m_Name: YUKA
+  m_EditorClassIdentifier: 
+  Name: YUKA
+  Info: X
+  Type: AERIAL
+  EaseOfUse: HARD
+  CharacterNameSFX: {fileID: 8300000, guid: 2c9b562502034c140a976ad0d7c4e12b, type: 3}
+  Animator: {fileID: 22100000, guid: 8acd9cd0777d67a4e9944f46f3e7e8bb, type: 2}
+  Character: {fileID: 21300000, guid: e0a64f8127ca7664fb29d161504b4b02, type: 3}
+  CharacterUI: {fileID: 21300000, guid: c3b691cce48b06046beb26275a981b66, type: 3}
+  UIDifficulty: 1
+  UISpeed: 5
+  UIRange: 2
+  MoveSpeed: 16
+  AirMoveSpeedScale: 0.8
+  JumpForce: 15
+  JumpTime: 12
+  Gravity: -0.7
+  FallScale: 3
+  InitJumpForceTime: 3
+  InitJumpForceScale: 1.2
+  DashForce: 22
+  DashTime: 18
+  DashITime: 18
+  DashCooldown: 12
+  DashRecoveryScaleDown: 0.05
+  SpecialAttack:
+    StartUp: 24
+    Active: 3
+    Recovery: 5
+    SFX: 
+    StartRigidbodyVelocity: {x: 0, y: 0}
+    ActiveRigidbodyVelocity: {x: 0, y: 0}
+    RecoveryRigidbodyVelocity: {x: 0, y: 40}
+    HurtBox:
+    - PosX: 0
+      PosY: 0.5
+      ScaleX: 4
+      ScaleY: 1
+      Direction: {x: 4, y: 1}
+  ForwardSpecialAttack:
+    StartUp: 32
+    Active: 3
+    Recovery: 5
+    SFX: 
+    StartRigidbodyVelocity: {x: 0, y: 0}
+    ActiveRigidbodyVelocity: {x: 0, y: 0}
+    RecoveryRigidbodyVelocity: {x: 20, y: 35}
+    HurtBox:
+    - PosX: 0
+      PosY: 0.5
+      ScaleX: 4
+      ScaleY: 1
+      Direction: {x: 4, y: 1}
+  AirSpecialAttack:
+    StartUp: 15
+    Active: 999
+    Recovery: 0
+    SFX: 
+    StartRigidbodyVelocity: {x: 0, y: 0}
+    ActiveRigidbodyVelocity: {x: 0, y: 0}
+    RecoveryRigidbodyVelocity: {x: 0, y: 0}
+    HurtBox:
+    - PosX: 0
+      PosY: 1
+      ScaleX: 5.5
+      ScaleY: 5.5
+      Direction: {x: 3, y: 2}

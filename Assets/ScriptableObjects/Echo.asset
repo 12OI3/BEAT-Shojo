@@ -1,0 +1,85 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4954302e4702cf8468d559b9bd9d3d38, type: 3}
+  m_Name: Echo
+  m_EditorClassIdentifier: 
+  Name: HIKARI ECHO
+  Info: X
+  Type: RANGE
+  EaseOfUse: NORMAL
+  CharacterNameSFX: {fileID: 8300000, guid: 7ad9bfa63a1cfc24a94ebbc792c20283, type: 3}
+  Animator: {fileID: 22100000, guid: 15fdb89e5df14504d990b57394152dc7, type: 2}
+  Character: {fileID: 21300000, guid: bd12c8898d7ddbf4487c2ab365766b58, type: 3}
+  CharacterUI: {fileID: 21300000, guid: 0fd16270402d65b4ea7272f9cdbea588, type: 3}
+  UIDifficulty: 3
+  UISpeed: 2
+  UIRange: 4
+  MoveSpeed: 17
+  AirMoveSpeedScale: 0.55
+  JumpForce: 16
+  JumpTime: 15
+  Gravity: -0.85
+  FallScale: 5
+  InitJumpForceTime: 3
+  InitJumpForceScale: 1.2
+  DashForce: 22
+  DashTime: 18
+  DashITime: 18
+  DashCooldown: 12
+  DashRecoveryScaleDown: 0.05
+  SpecialAttack:
+    StartUp: 10
+    Active: 30
+    Recovery: 18
+    SFX: 
+    StartRigidbodyVelocity: {x: 0, y: 0}
+    ActiveRigidbodyVelocity: {x: 0, y: 0}
+    RecoveryRigidbodyVelocity: {x: 0, y: 0}
+    HurtBox:
+    - PosX: 0
+      PosY: 1.5
+      ScaleX: 6.5
+      ScaleY: 3.5
+      Direction: {x: 3, y: 2}
+    - PosX: 0
+      PosY: 2
+      ScaleX: 5
+      ScaleY: 4.5
+      Direction: {x: 2, y: 3}
+  ForwardSpecialAttack:
+    StartUp: 12
+    Active: 10
+    Recovery: 20
+    SFX: 
+    StartRigidbodyVelocity: {x: 0, y: 0}
+    ActiveRigidbodyVelocity: {x: 0, y: 0}
+    RecoveryRigidbodyVelocity: {x: 0, y: 0}
+    HurtBox:
+    - PosX: 3.5
+      PosY: 1.5
+      ScaleX: 6.5
+      ScaleY: 2
+      Direction: {x: 4, y: 1}
+  AirSpecialAttack:
+    StartUp: 10
+    Active: 10
+    Recovery: 24
+    SFX: 
+    StartRigidbodyVelocity: {x: 0, y: 0}
+    ActiveRigidbodyVelocity: {x: 0, y: 5}
+    RecoveryRigidbodyVelocity: {x: 0, y: 0}
+    HurtBox:
+    - PosX: 2
+      PosY: 2
+      ScaleX: 4
+      ScaleY: 4
+      Direction: {x: 4, y: 1}
